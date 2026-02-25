@@ -1,0 +1,5 @@
+CauhinhVaoraTrangThai.c:48:5:main	8	static
+CauhinhVaoraTrangThai.c:78:13:mainInit	8	static
+CauhinhVaoraTrangThai.c:88:13:led_Init	16	static
+CauhinhVaoraTrangThai.c:107:13:buzzer_Init	16	static
+CauhinhVaoraTrangThai.c:126:13:buttonB2_Init	16	static

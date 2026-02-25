@@ -1,0 +1,150 @@
+/*
+ * CauhinhVaoraTrangThai.c
+ *
+ *  Created on: Feb 25, 2026
+ *      Author: DELL
+ */
+
+ /******************************************************************************/
+/******************************************************************************/
+/*                              INCLUDE FILES                                 */
+/******************************************************************************/
+#include <stdio.h>
+#include <stdint.h>
+#include <stm32f401re.h>
+#include <stm32f401re_rcc.h> // thêm thự viện RCC cấp xung clock cho GPIO
+#include <stm32f401re_gpio.h>// thêm thư viên GPIO
+
+/******************************************************************************/
+/*                     PRIVATE TYPES and DEFINITIONS                         */
+/******************************************************************************/
+#define BUTTON_PRESS			0
+#define BUTTON_RELEASE			1
+//Define LED
+ #define LED_GPIO_PORT			GPIOA
+ #define LED_GPIO_PIN			GPIO_Pin_0
+ #define LED_GPIO_CLOCK_EN		RCC_AHB1Periph_GPIOA
+ //Define Button
+ #define BUZZER_GPIO_PORT		GPIOC
+ #define BUZZER_GPIO_PIN		GPIO_Pin_9
+ #define BUZZER_GPIO_CLOCK_EN	RCC_AHB1Periph_GPIOC
+ //Define Button
+ #define BUTTON_GPIO_PORT		GPIOB
+ #define BUTTON_GPIO_PIN		GPIO_Pin_3
+ #define BUTTON_GPIO_CLOCK_EN	RCC_AHB1Periph_GPIOB
+
+/******************************************************************************/
+/*                     EXPORTED TYPES and DEFINITIONS                         */
+/******************************************************************************/
+
+/******************************************************************************/
+/*                              PRIVATE DATA                                  */
+/******************************************************************************/
+
+/******************************************************************************/
+/*                              EXPORTED DATA                                 */
+/******************************************************************************/
+
+/******************************************************************************/
+/*                            PRIVATE FUNCTIONS                               */
+/******************************************************************************/
+ static void led_Init(void)
+ {
+
+ // Bước 1: Khai báo GPIO kiểu structure.
+ GPIO_InitTypeDef GPIO_InitStructure;
+
+ // Bước 2: Cấp xung Clock hoạt đong cho Port A.
+ RCC_AHB1PeriphClockCmd(LED_GPIO_CLOCK_EN, ENABLE);
+
+ // Bước 3: Cấu hình các thông số cho GPIO: Pin, Mode, Speed, OType, Pu/Pd.
+ GPIO_InitStructure.GPIO_Pin = LED_GPIO_PIN;
+ GPIO_InitStructure.GPIO_Mode = GPIO_Mode_OUT;
+ GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+ GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+ GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_UP;
+
+ // Bước 4: Khởi tạo các giá trị sử dụng hàm GPIO_Init.
+ GPIO_Init(LED_GPIO_PORT, &GPIO_InitStructure);
+
+ }
+ static void buzzer_Init(void) {
+ GPIO_InitTypeDef GPIO_InitStructure;
+
+ RCC_AHB1PeriphClockCmd(BUZZER_GPIO_CLOCK_EN, ENABLE);
+
+ GPIO_InitStructure.GPIO_Pin = BUZZER_GPIO_PIN;
+
+ GPIO_InitStructure.GPIO_Mode = GPIO_Mode_OUT;
+
+ GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+
+ GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+
+ GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_UP;
+
+ GPIO_Init(BUZZER_GPIO_PORT, &GPIO_InitStructure);
+
+ }
+ static void buttonB2_Init(void) {
+ // Bước 1: Khai báo GPIO kiểu structure.
+ GPIO_InitTypeDef GPIO_InitStructure;
+
+ // Bước 2: Cấp xung Clock hoat đong cho Port B.
+ RCC_AHB1PeriphClockCmd(BUTTON_GPIO_CLOCK_EN, ENABLE);
+
+ // Bước 3: Cấu hình các thông số cho GPIO: Pin, Mode, Pu/Pd.
+ // Chọn chân
+ GPIO_InitStructure.GPIO_Pin = BUTTON_GPIO_PIN;
+
+ //Chon Mode Input
+ GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IN;
+
+ // Trang thái ban đầu kéo lên
+ GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_UP;
+
+ // Khởi tạo các giá trị cho GPIO
+ GPIO_Init(GPIOB, &GPIO_InitStructure);
+
+ }
+
+/******************************************************************************/
+/*                            EXPORTED FUNCTIONS                              */
+/******************************************************************************/
+ void mainInit(void)
+ {
+     buttonB2_Init();         // Khởi tạo nút nhấn
+     led_Init();              // Khởi tạo LED
+     buzzer_Init();           // Khởi tạo buzzer
+ }
+ int main(void)
+ {
+ // Initialize
+ mainInit();
+
+ while(1)
+ {
+ // Sử dụng hàm GPIO_ReadInputDataBit để đọc trang thái đầu vào của nút nhấn
+
+ if(GPIO_ReadInputDataBit(BUTTON_GPIO_PORT, BUTTON_GPIO_PIN) == BUTTON_PRESS)
+ {
+ GPIO_SetBits(LED_GPIO_PORT,LED_GPIO_PIN);
+ GPIO_SetBits(BUZZER_GPIO_PORT, BUZZER_GPIO_PIN);
+ }
+ else
+ {
+ GPIO_ResetBits(LED_GPIO_PORT,LED_GPIO_PIN);
+ GPIO_ResetBits(BUZZER_GPIO_PORT, BUZZER_GPIO_PIN); // Turn OFF Buzzer
+
+ // Turn ON Led
+ // Turn ON Buzzer
+
+ // Turn OFF Led
+
+ }
+
+ }
+
+ }
+/******************************************************************************/
+

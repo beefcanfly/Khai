@@ -1,0 +1,60 @@
+!SESSION 2026-02-24 22:13:18.338 -----------------------------------------------
+eclipse.buildId=Version 1.7.0
+java.version=11.0.10
+java.vendor=AdoptOpenJDK
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-24 22:14:01.474
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-24 22:14:01.585
+!MESSAGE Log4j initialized with config file D:\Hoc\k2\TranQuangKhai-HeThongNhungIoT\.metadata\.log4j.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-24 22:14:07.310
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:17:43.300
+!MESSAGE Indexed 'Bai5-NgoaiviGPIO' (3 sources, 53 headers) in 1.28 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:22:04.826
+!MESSAGE Indexed 'Bai8-NgatchanGPIO' (0 sources, 0 headers) in 0 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:22:06.061
+!MESSAGE Indexed 'Bai8-NgatchanGPIO' (3 sources, 53 headers) in 0.549 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:25:44.198
+!MESSAGE Indexed 'Bai6-ThuvienGPIO' (2 sources, 53 headers) in 0.533 sec: 1,962 declarations; 2,808 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:40:39.626
+!MESSAGE Indexed 'Bai6-LaptrinhThuvienGPIO' (2 sources, 53 headers) in 0.487 sec: 1,962 declarations; 2,808 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:54:33.175
+!MESSAGE Indexed 'Bai16-ThuvienAPIsNgoaiviTimer' (0 sources, 0 headers) in 0 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 22:54:34.332
+!MESSAGE Indexed 'Bai16-ThuvienAPIsNgoaiviTimer' (3 sources, 53 headers) in 0.478 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 23:35:35.302
+!MESSAGE Indexed 'Bai6-ThuvienGPIO' (2 sources, 53 headers) in 0.521 sec: 1,962 declarations; 2,808 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+!SESSION 2026-02-25 09:48:14.806 -----------------------------------------------
+eclipse.buildId=Version 1.7.0
+java.version=11.0.10
+java.vendor=AdoptOpenJDK
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-25 09:48:37.359
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-25 09:48:37.450
+!MESSAGE Log4j initialized with config file D:\Hoc\k2\TranQuangKhai-HeThongNhungIoT\.metadata\.log4j.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-25 09:48:48.134
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 09:49:41.626
+!MESSAGE Indexed 'Bai6-ThuvienGPIO' (3 sources, 53 headers) in 1.3 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 10:01:06.518
+!MESSAGE Indexed 'Bai16-ThuvienAPIsNgoaiviTimer' (3 sources, 53 headers) in 0.661 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)

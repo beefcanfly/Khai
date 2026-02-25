@@ -1,0 +1,13 @@
+stm32f401re_gpio.c:61:6:GPIO_Init	32	static
+stm32f401re_gpio.c:101:6:GPIO_StructInit	16	static
+stm32f401re_gpio.c:124:6:GPIO_PinLockConfig	24	static
+stm32f401re_gpio.c:167:9:GPIO_ReadInputDataBit	24	static
+stm32f401re_gpio.c:189:10:GPIO_ReadInputData	16	static
+stm32f401re_gpio.c:204:9:GPIO_ReadOutputDataBit	24	static
+stm32f401re_gpio.c:226:10:GPIO_ReadOutputData	16	static
+stm32f401re_gpio.c:243:6:GPIO_SetBits	16	static
+stm32f401re_gpio.c:260:6:GPIO_ResetBits	16	static
+stm32f401re_gpio.c:278:6:GPIO_WriteBit	16	static
+stm32f401re_gpio.c:298:6:GPIO_Write	16	static
+stm32f401re_gpio.c:311:6:GPIO_ToggleBits	16	static
+stm32f401re_gpio.c:391:6:GPIO_PinAFConfig	24	static
